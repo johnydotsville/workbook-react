@@ -7,7 +7,7 @@ import { NoteView } from './components/NoteView'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter basename='/workbook'>
+    <BrowserRouter basename={import.meta.env.VITE_BASEPATH}>
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/konspekt/*" element={<NoteView />} />
@@ -15,6 +15,12 @@ createRoot(document.getElementById('root')!).render(
     </BrowserRouter>
   </StrictMode>,
 )
+
+
+/*
+  Если basename вообще убрать, то будет что-то добавляться?
+  Если basename / и path /, то будет добавляться второй / ?
+*/
 
 
 // Вот так работает главная страница

@@ -8,7 +8,7 @@ export default defineConfig({
     react(), 
     tsconfigPaths()
   ],
-  base: './',
+  base: './',  // Чтобы отсчет велся от точки загрузки страницы (gh.io/workbook), а не от ориджина (gh.io)
   build: {
     outDir: 'docs'
   }
