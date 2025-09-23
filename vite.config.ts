@@ -8,7 +8,7 @@ export default defineConfig({
     react(), 
     tsconfigPaths()
   ],
-  base: './',
+  // base: './',
   build: {
     outDir: 'docs'
   }
