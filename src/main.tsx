@@ -7,7 +7,7 @@ import { NoteView } from './components/NoteView'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter basename={import.meta.env.VITE_BASEPATH}>
+    <BrowserRouter basename={import.meta.env.VITE_BASE_PATH}>
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/konspekt/*" element={<NoteView />} />
