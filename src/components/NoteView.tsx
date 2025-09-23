@@ -6,10 +6,13 @@ import { useLocation } from "react-router-dom";
 
 export function NoteView() {
   const location = useLocation();
+  console.log('location: ' + location);
   const basePath = [import.meta.env.VITE_BASE_PATH, location.pathname]
     .filter(Boolean)
     .join('/')
     .replace(/\/+/g, '/');
+  console.log('env inlined: ' + import.meta.env.VITE_BASE_PATH);
+  console.log('basepath: ' + basePath)
   
   const [note, setNote] = useState<string>('');
   const [noteLoading, setNoteLoading] = useState<boolean>(false);
