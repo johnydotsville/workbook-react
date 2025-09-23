@@ -18,6 +18,7 @@ export function NoteView() {
   useEffect(() => {
     (async () => {
       const url = `${basePath}/index.md`;
+      console.log('Загружаю заметку из ' + url)
       setNoteLoading(true);
       try {
         const note = await fetch(url);
